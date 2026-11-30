@@ -2,8 +2,33 @@
   "schemaVersion": 1,
   "repository": "erlingdiniy/duit-beta",
   "minExclusiveVersionCode": 1002000,
-  "updatedAt": "2026-11-28T12:13:57.297Z",
+  "updatedAt": "2026-11-30T11:35:13.475Z",
   "releases": {
+    "v11.1.0": {
+      "tag": "v11.1.0",
+      "version": "11.1.0",
+      "versionCode": 11001000,
+      "channel": "stable",
+      "broadcastId": "duit-release-11.1.0",
+      "assetSha256": "362f94b416e1151ed26f81f1261349e32beb95a7e1cd3c1f5c2986746b412a22",
+      "status": "sent",
+      "createdAt": "2026-11-30T11:35:13.209Z",
+      "updatedAt": "2026-11-30T11:35:13.475Z",
+      "topics": {
+        "duit_announcements": {
+          "status": "sent",
+          "sentAt": "2026-11-30T11:35:13.209Z",
+          "messageId": "4220477424073357174",
+          "attempts": 1
+        },
+        "duit_beta_broadcasts": {
+          "status": "sent",
+          "sentAt": "2026-11-30T11:35:13.475Z",
+          "messageId": "-6788904957347132554",
+          "attempts": 1
+        }
+      }
+    },
     "v11.0.1": {
       "tag": "v11.0.1",
       "version": "11.0.1",
